@@ -21,21 +21,32 @@ paid APIs, deep parsing and automatic merges.
 
 Bootstrap directories
 
-- `docs/` holds project decisions and eventually the aggregate study in `docs/study.md`.
+- `docs/` holds project decisions and study documentation.
 - `evidence/` holds the Evidence Pack and anonymized study data.
 - `evidence/screenshots/` holds redacted captures.
 - `.agents/skills/` holds repository skills such as fixture building and evidence logging.
 - `.codex/agents/` holds custom agent definitions for independent tasks.
 
-Proposed source layout, subject to Design
+## Planned vs present
+
+DriftGuard's self-check skips items under the exact heading
+**Planned (not yet present)** until the next heading of equal or higher
+rank. Everywhere else, all referenced repository paths and project commands
+must exist. Move each item out of the planned section as soon as it is
+implemented and verified. Stage 3 (Design) will formalize this rule.
+
+## Planned (not yet present)
+
+### Source layout and study
 
 - `packages/core/` contains pure checks, scoring and unit tests.
 - `packages/cli/` adapts the checker for terminal use.
 - `apps/api/` handles repository input and Express requests.
 - `apps/web/` contains the React report interface.
 - `tests/fixtures/` contains inert sample repositories with known outcomes.
+- `docs/study.md` records the study method and aggregate results.
 
-## Local commands
+### Local commands
 
 No package manifest or test runner exists at bootstrap. These are planned
 root commands for DriftGuard itself. Verify them against the manifest when
@@ -83,6 +94,19 @@ decisions. Wait for the owner's explicit go before advancing.
 8. **Automate** — lint, tests, blocking self-check and Codex PR review.
    Optional docs-fix proposals require human review. Never auto-merge.
 
+## Stage name mapping
+
+| Stage | DriftGuard | Workshop |
+| --- | --- | --- |
+| 1 | Understand | Understand |
+| 2 | Plan | Plan |
+| 3 | Design | Design |
+| 4 | Build | Build |
+| 5 | Test | Test |
+| 6 | Review | Review |
+| 7 | Ship | Ship |
+| 8 | Automate | Automate |
+
 ## Codex and evidence
 
 Prefer high effort for stages 1–3, review and security, medium for build
@@ -92,7 +116,8 @@ when useful. Explain which capabilities were used and why. Create at least
 two useful repo skills as their workflows become concrete.
 
 Record work as it happens. Never reconstruct evidence later or claim
-unverified settings. Start `evidence/stage-0N-<name>.md` at each stage.
+unverified settings. Start a numbered stage note in `evidence/` at each
+stage using the filename pattern `stage-0N-<name>.md`.
 Record goal, actual model, effort and rationale, prompt summary, outputs,
 changed files, commit hash, verification, mistakes and iterations. Record
 the work commit hash in a subsequent evidence commit.
