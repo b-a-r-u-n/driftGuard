@@ -21,7 +21,7 @@ paid APIs, deep parsing and automatic merges.
 
 Bootstrap directories
 
-- `docs/` holds project decisions and study documentation.
+- `docs/` holds the problem brief in `docs/understand.md` and study protocol in `docs/study.md`.
 - `evidence/` holds the Evidence Pack and anonymized study data.
 - `evidence/screenshots/` holds redacted captures.
 - `.agents/skills/` holds repository skills such as fixture building and evidence logging.
@@ -37,14 +37,13 @@ implemented and verified. Stage 3 (Design) will formalize this rule.
 
 ## Planned (not yet present)
 
-### Source layout and study
+### Source layout
 
 - `packages/core/` contains pure checks, scoring and unit tests.
 - `packages/cli/` adapts the checker for terminal use.
 - `apps/api/` handles repository input and Express requests.
 - `apps/web/` contains the React report interface.
 - `tests/fixtures/` contains inert sample repositories with known outcomes.
-- `docs/study.md` records the study method and aggregate results.
 
 ### Local commands
 
