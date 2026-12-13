@@ -66,7 +66,7 @@ These targets are unmeasured. Record failures alongside passes.
 | Detection | For every family, catch two seeded mismatches and leave two corresponding valid examples clean. Include both environment directions and both agent checks. |
 | Report consistency | For the same fixture snapshot, CLI and web produce identical finding locations, severities, fixes and score on three runs. All findings contain evidence. |
 | Speed | On a documented machine, median local check under 3 seconds across five runs on 1,000 text files totaling 5 MiB. Measure remote download separately. |
-| Usefulness | In a timed exercise, at least two of three first-time users locate and correct both stale instructions within five minutes without coaching. If recruitment fails, mark untested. |
+| Usability (anecdotal) | In a timed exercise, at least two of three first-time users locate and correct both stale instructions within five minutes without coaching. If recruitment fails, mark untested. |
 | Noise | At least 90% of manually reviewed blocking findings confirmed in the study. Publish counts and mark fewer than 20 reviewed as insufficient evidence. |
 | CI | A seeded stale script fails DriftGuard's own build and the corrected fixture passes. |
 
